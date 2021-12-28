@@ -1,10 +1,12 @@
-* [Strings](https://github.com/cognophile/Toolblox/wiki/Strings)
-* Numbers
-* Collections
-* Objects
-* Dates
-* Validation
-* JSON
-* Exceptions
-* Guard
-* MVC
+* [Home](https://github.com/cognophile/Toolblox/wiki/Home)
+* [Documentation](https://github.com/cognophile/Toolblox/wiki/Documentation)
+    * [Strings](https://github.com/cognophile/Toolblox/wiki/Strings)
+    * Numbers
+    * Collections
+    * Objects
+    * Dates
+    * Validation
+    * JSON
+    * Exceptions
+    * Guard
+    * MVC
