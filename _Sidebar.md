@@ -1,4 +1,4 @@
-* Strings
+* [Strings](https://github.com/cognophile/Toolblox/wiki/Strings)
 * Numbers
 * Collections
 * Objects
