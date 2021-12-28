@@ -6,13 +6,24 @@ The documentation is broken down into the various `blocks` which form the suite 
 Access the suite of the functionality provided by the library via this class and its members. Alternative access to a select functionality set is also available via the Extensions namespace of the library. 
 
 #### Members
+The below members can be accessed statically via the `Toolblox` class, or upon an instance of said class. These encapsulate and provide the functionality of the library in a categorised manner. Documentation for their public members can be found in the right-hand sidebar.
+ 
 ```csharp
-
+public static StringBlock Strings;
+public static NumberBlock Numbers;
+public static CollectionBlock Collections;
+public static ObjectBlock Objects;
+public static DateBlock Dates;
+public static JsonBlock Json;
+public static ValidationBlock Validation;
+public static MvcBlock Mvc;
+public static GuardBlock Guards;
+public static TestBlock Tests;
 ```
 
 #### Interfaces
 ##### Instances
-```
+```csharp
 using Cognophile.Toolblox;
 ...
 
@@ -26,7 +37,7 @@ public static void DoSomething(string myString)
 ```
 
 ##### Statically
-```
+```csharp
 using Cognophile.Toolblox;
 ...
 
@@ -39,7 +50,7 @@ public static void DoSomething(string myString)
 ```
 
 ##### Extensions
-```
+```csharp
 using Cognophile.Toolblox.Extensions;
 ...
 
