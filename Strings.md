@@ -1,10 +1,19 @@
 ## Index
 * [Deterministic Members](#deterministicmembers)
     * [`IsNull(string subject)`](#isnull)
+    * [`IsEmpty(string subject)`](#isempty)
+    * [`IsWhitespace(string subject)`](#iswhitespace)
     * [`IsNullOrEmpty(string subject)`](#isnullorempty)
     * [`IsNullOrWhitespace(string subject)`](#isnullorwhitespace)
+    * [`IsTitlecase(string subject)`](#istitlecase)
+    * [`Matches(string subject, string pattern)`](#matches)
+    * [`Contains(string haystack, string needle)`](#contains)
 * [Fetching Members](#fetchingmembers)
+    * [`Between(string subject, string left, string right)`](#between)
 * [Mutative Members](#mutativemembers)
+    * [`Explode(string subject, char[] separators)`](#explode)
+    * [`Implode(char separator, ICollection<string> substrings)`](#implode)
+    * [`Titlecase(string subject)`](#titlecase)
 
 # Deterministic Members
 ### IsNull
@@ -17,6 +26,30 @@ Determines whether the given subject is `null`.
 ```csharp
 public static bool IsNull(string subject);
 public static bool IsNull(this string subject);
+```
+
+### IsEmpty
+Determines whether the given subject is empty.
+
+#### Arguments
+* `subject` | `string`: The string upon which to assert the behaviour of the method.
+
+#### Interfaces
+```csharp
+public static bool IsEmpty(string subject);
+public static bool IsEmpty(this string subject);
+```
+
+### IsWhitespace
+Determines whether the given subject is whitespace.
+
+#### Arguments
+* `subject` | `string`: The string upon which to assert the behaviour of the method.
+
+#### Interfaces
+```csharp
+public static bool IsWhitespace(string subject);
+public static bool IsWhitespace(this string subject);
 ```
 
 ### IsNullOrEmpty
@@ -43,5 +76,93 @@ public static bool IsNullOrWhitespace(string subject);
 public static bool IsNullOrWhitespace(this string subject);
 ```
 
+### IsTitlecase
+Determines whether the given subject has title casing.
+
+#### Arguments
+* `subject` | `string`: The string upon which to assert the behaviour of the method.
+
+#### Interfaces
+```csharp
+public static bool IsTitlecase(string subject);
+public static bool IsTitlecase(this string subject);
+```
+
+### Matches
+Determines whether the given subject matches the given regex pattern.
+
+#### Arguments
+* `subject` | `string`: The string upon which to assert the behaviour of the method.
+* `pattern` | `string`: The Regex pattern to inspect the string against.
+
+#### Interfaces
+```csharp
+public static bool Matches(string subject, string pattern);
+public static bool Matches(this string subject, string pattern);
+```
+
+### Contains
+Determines whether the given subject contains the given substring.
+
+#### Arguments
+* `haystack` | `string`: The string upon which to assert the behaviour of the method.
+* `needle` | `string`: The substring to locate within the original string.
+
+#### Interfaces
+```csharp
+public static bool Contains(string haystack string needle);
+public static bool Contains(this string haystack, string needle);
+```
+
 # Fetching Members
+### Between
+Retrieves the section of the string located between the given bookends.
+
+#### Arguments
+* `subject` | `string`: The string upon which the method should operate.
+* `left` | `string`: The string to start the subsection at.
+* `right` | `string`: The string to end the subsection at.
+
+#### Interfaces
+```csharp
+public static string Between(string subject string left, string right);
+public static string Between(this string subject string left, string right);
+```
+
 # Mutative Members
+### Explode
+Explode the given string into a collection, delimited by the given separator(s).
+
+#### Arguments
+* `subject` | `string`: The string upon which the method should operate.
+* `separators` | `string`: The array of separators to split the string by.
+
+#### Interfaces
+```csharp
+public static ICollection<string> Explode(string subject, char[] separators);
+public static ICollection<string> Explode(this string subject, char[] separators);
+```
+
+### Implode
+Implode the given collection of strings to a single string using the given separator.
+
+#### Arguments
+* `separator` | `char`: The delimiter character to join the strings by.
+* `substrings` | `ICollection<string>`: The substrings to be joined together.
+
+#### Interfaces
+```csharp
+public static string Implode(char separator, ICollection<string> substrings);
+```
+
+### Titlecase
+Convert the given string to title case.
+
+#### Arguments
+* `subject` | `string`: The string upon which the method should operate.
+
+#### Interfaces
+```csharp
+public static string Titlecase(string subject);
+public static string Titlecase(this string subject);
+```
