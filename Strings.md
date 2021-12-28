@@ -13,7 +13,6 @@ Determines whether the given subject is `null`.
 
 #### Interfaces
 ```csharp
-public bool IsNull(string subject);
 public static bool IsNull(string subject);
 public static bool IsNull(this string subject);
 ```
