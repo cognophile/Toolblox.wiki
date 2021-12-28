@@ -8,5 +8,6 @@
     * Validation
     * JSON
     * Exceptions
-    * Guard
+    * Guards
     * MVC
+    * Tests
