@@ -1,5 +1,5 @@
 ## Index
-* [Deterministic Members](#deterministicmembers)
+* [Deterministic Members](#deterministic-members)
     * [`IsNull(string subject)`](#isnull)
     * [`IsEmpty(string subject)`](#isempty)
     * [`IsWhitespace(string subject)`](#iswhitespace)
@@ -8,9 +8,9 @@
     * [`IsTitlecase(string subject)`](#istitlecase)
     * [`Matches(string subject, string pattern)`](#matches)
     * [`Contains(string haystack, string needle)`](#contains)
-* [Fetching Members](#fetchingmembers)
+* [Fetching Members](#fetching-members)
     * [`Between(string subject, string left, string right)`](#between)
-* [Mutative Members](#mutativemembers)
+* [Mutative Members](#mutative-members)
     * [`Explode(string subject, char[] separators)`](#explode)
     * [`Implode(char separator, ICollection<string> substrings)`](#implode)
     * [`Titlecase(string subject)`](#titlecase)
