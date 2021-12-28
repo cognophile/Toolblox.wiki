@@ -1,6 +1,9 @@
 ## Index
 * [Deterministic Members](#deterministicmembers)
     * [`IsNull(string subject)`](#isnull)
+    * [`IsNullOrEmpty(string subject)`](#isnullorempty)
+    * [`IsNullOrWhitespace(string subject)`](#isnullorwhitespace)
+
 * [Fetching Members](#fetchingmembers)
 * [Mutative Members](#mutativemembers)
 
