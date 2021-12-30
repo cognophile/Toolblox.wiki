@@ -6,6 +6,7 @@
     * [`IsNullOrEmpty(string subject)`](#isnullorempty)
     * [`IsNullOrWhitespace(string subject)`](#isnullorwhitespace)
     * [`IsTitlecase(string subject)`](#istitlecase)
+    * [`IsCapitalised(string subject)`](#iscapitalised)
     * [`Matches(string subject, string pattern)`](#matches)
     * [`Contains(string haystack, string needle)`](#contains)
 * [Fetching Members](#fetching-members)
@@ -14,6 +15,7 @@
     * [`Explode(string subject, char[] separators)`](#explode)
     * [`Implode(char separator, ICollection<string> substrings)`](#implode)
     * [`Titlecase(string subject)`](#titlecase)
+    * [`Capitalise(string subject)`](#capitalise)
 
 # Deterministic Members
 ### IsNull
@@ -86,6 +88,18 @@ Determines whether the given subject has title casing.
 ```csharp
 public static bool IsTitlecase(string subject);
 public static bool IsTitlecase(this string subject);
+```
+
+### IsCapitalised
+Determines whether the given string features a capitalised first word. 
+
+#### Arguments
+* `subject` | `string`: The string upon which the method should operate.
+
+#### Interfaces
+```csharp
+public static bool IsCapitalised(string subject);
+public static bool IsCapitalised(this string subject);
 ```
 
 ### Matches
@@ -165,4 +179,15 @@ Convert the given string to title case.
 ```csharp
 public static string Titlecase(string subject);
 public static string Titlecase(this string subject);
+```
+### Capitalise
+Convert the given string to have one with a capitalised first word.
+
+#### Arguments
+* `subject` | `string`: The string upon which the method should operate.
+
+#### Interfaces
+```csharp
+public static string Capitalise(string subject);
+public static string Capitalise(this string subject);
 ```
