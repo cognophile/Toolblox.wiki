@@ -121,11 +121,12 @@ Determines whether the given subject contains the given substring.
 #### Arguments
 * `haystack` | `string`: The string upon which to assert the behaviour of the method.
 * `needle` | `string`: The substring to locate within the original string.
+* `insensitive` | `bool: false`: Determines whether to make the search case sensitive or not.
 
 #### Interfaces
 ```csharp
-public static bool Contains(string haystack string needle);
-public static bool Contains(this string haystack, string needle);
+public static bool Contains(string haystack string needle, bool insensitive = false);
+public static bool Contains(this string haystack, string needle, bool insensitive = false);
 ```
 
 # Fetching Members
