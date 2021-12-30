@@ -7,6 +7,9 @@
     * [`IsNullOrWhitespace(string subject)`](#isnullorwhitespace)
     * [`IsTitlecase(string subject)`](#istitlecase)
     * [`IsCapitalised(string subject)`](#iscapitalised)
+    * [`IsAlpha(string subject)`](#isalpha)
+    * [`IsNumeric(string subject)`](#isnumeric)
+    * [`IsAlphaNumeric(string subject)`](#isalphanumeric)
     * [`Matches(string subject, string pattern)`](#matches)
 * [Fetching Members](#fetching-members)
     * [`Between(string subject, string left, string right)`](#between)
@@ -99,6 +102,42 @@ Determines whether the given string features a capitalised first word.
 ```csharp
 public static bool IsCapitalised(string subject);
 public static bool IsCapitalised(this string subject);
+```
+
+### IsAlpha
+Determines whether the given subject is formed of alpha-only characters.
+
+#### Arguments
+* `subject` | `string`: The string upon which the method should operate.
+
+#### Interfaces
+```csharp
+public static bool IsAlpha(string subject);
+public static bool IsAlpha(this string subject);
+```
+
+### IsNumeric
+Determines whether the given subject is formed of numeric-only characters.
+
+#### Arguments
+* `subject` | `string`: The string upon which the method should operate.
+
+#### Interfaces
+```csharp
+public static bool IsNumeric(string subject);
+public static bool IsNumeric(this string subject);
+```
+
+### IsAlphaNumeric
+Determines whether the given subject is formed of alphanumeric characters.
+
+#### Arguments
+* `subject` | `string`: The string upon which the method should operate.
+
+#### Interfaces
+```csharp
+public static bool IsAlphaNumeric(string subject);
+public static bool IsAlphaNumeric(this string subject);
 ```
 
 ### Matches
