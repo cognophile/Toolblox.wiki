@@ -8,7 +8,7 @@
     * [`IsTitlecase(string subject)`](#istitlecase)
     * [`IsCapitalised(string subject)`](#iscapitalised)
     * [`Matches(string subject, string pattern)`](#matches)
-    * [`Contains(string haystack, string needle)`](#contains)
+    * [`Contains(string haystack, string needle, bool insensitive = false)`](#contains)
 * [Fetching Members](#fetching-members)
     * [`Between(string subject, string left, string right)`](#between)
 * [Mutative Members](#mutative-members)
