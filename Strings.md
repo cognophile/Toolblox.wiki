@@ -8,7 +8,6 @@
     * [`IsTitlecase(string subject)`](#istitlecase)
     * [`IsCapitalised(string subject)`](#iscapitalised)
     * [`Matches(string subject, string pattern)`](#matches)
-    * [`Contains(string haystack, string needle, bool insensitive = false)`](#contains)
 * [Fetching Members](#fetching-members)
     * [`Between(string subject, string left, string right)`](#between)
 * [Mutative Members](#mutative-members)
@@ -113,20 +112,6 @@ Determines whether the given subject matches the given regex pattern.
 ```csharp
 public static bool Matches(string subject, string pattern);
 public static bool Matches(this string subject, string pattern);
-```
-
-### Contains
-Determines whether the given subject contains the given substring.
-
-#### Arguments
-* `haystack` | `string`: The string upon which to assert the behaviour of the method.
-* `needle` | `string`: The substring to locate within the original string.
-* `insensitive` | `bool: false`: Determines whether to make the search case sensitive or not.
-
-#### Interfaces
-```csharp
-public static bool Contains(string haystack string needle, bool insensitive = false);
-public static bool Contains(this string haystack, string needle, bool insensitive = false);
 ```
 
 # Fetching Members
