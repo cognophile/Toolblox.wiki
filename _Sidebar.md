@@ -4,10 +4,7 @@
     * Numbers
     * Collections
     * Objects
+    * Boolean
     * Dates
-    * Validation
     * JSON
-    * Exceptions
-    * Guards
-    * MVC
-    * Tests
+    * OperationResult
