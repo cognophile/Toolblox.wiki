@@ -1,1 +1,1 @@
-Copyright © 2021 cognophile
+Copyright © 2022 cognophile
