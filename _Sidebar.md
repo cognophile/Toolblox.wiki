@@ -4,7 +4,7 @@
     * Numbers
     * Collections
     * Objects
-    * Boolean
+    * [Boolean](https://github.com/cognophile/Toolblox/wiki/Boolean)
     * Dates
     * JSON
     * OperationResult
