@@ -1,5 +1,4 @@
-## Boolean
-### Index
+## Index
 * [ToTextual](#totextual)
 
 ### ToTextual
