@@ -5,6 +5,6 @@
     * [Collections](https://github.com/cognophile/Toolblox/wiki/Collections)
     * [Objects](https://github.com/cognophile/Toolblox/wiki/Objects)
     * [Boolean](https://github.com/cognophile/Toolblox/wiki/Boolean)
-    * Dates
+    * [Dates](https://github.com/cognophile/Toolblox/wiki/Dates)
     * [JSON](https://github.com/cognophile/Toolblox/wiki/Json)
     * OperationResult
