@@ -2,7 +2,7 @@
 * [Documentation](https://github.com/cognophile/Toolblox/wiki/Documentation)
     * [Strings](https://github.com/cognophile/Toolblox/wiki/Strings)
     * Numbers
-    * Collections
+    * [Collections](https://github.com/cognophile/Toolblox/wiki/Collections)
     * Objects
     * [Boolean](https://github.com/cognophile/Toolblox/wiki/Boolean)
     * Dates
