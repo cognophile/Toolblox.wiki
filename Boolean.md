@@ -1,6 +1,8 @@
 ## Index
 * [ToTextual](#totextual)
 
+---
+
 ### ToTextual
 Returns a textual representation of the boolean value.
 
