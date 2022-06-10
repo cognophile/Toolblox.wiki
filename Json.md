@@ -2,6 +2,8 @@
 * [IsParsable](#isparsable)
 * [Serialize](#serialize)
 * [Deserialize](#deserialize)
+    * [Overload (1/2)](#overload-12)
+    * [Overload (2/2)](#overload-22)
 
 ---
 
