@@ -1,5 +1,7 @@
 ## Index
 * [ToTextual](#totextual)
+* [IsFalse](#isfalse)
+* [IsTrue](#istrue)
 
 ---
 
