@@ -3,7 +3,7 @@
     * [Strings](https://github.com/cognophile/Toolblox/wiki/Strings)
     * Numbers
     * [Collections](https://github.com/cognophile/Toolblox/wiki/Collections)
-    * Objects
+    * [Objects](https://github.com/cognophile/Toolblox/wiki/Objects)
     * [Boolean](https://github.com/cognophile/Toolblox/wiki/Boolean)
     * Dates
     * JSON
