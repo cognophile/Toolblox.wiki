@@ -1,4 +1,5 @@
-## Index
+## Strings
+### Index
 * [Deterministic Members](#deterministic-members)
     * [`IsNull(string subject)`](#isnull)
     * [`IsEmpty(string subject)`](#isempty)
@@ -28,6 +29,7 @@ Determines whether the given subject is `null`.
 
 #### Interfaces
 ```csharp
+public bool IsNull(string subject);
 public static bool IsNull(string subject);
 public static bool IsNull(this string subject);
 ```
@@ -40,6 +42,7 @@ Determines whether the given subject is empty.
 
 #### Interfaces
 ```csharp
+public bool IsEmpty(string subject);
 public static bool IsEmpty(string subject);
 public static bool IsEmpty(this string subject);
 ```
@@ -52,6 +55,7 @@ Determines whether the given subject is whitespace.
 
 #### Interfaces
 ```csharp
+public bool IsWhitespace(string subject);
 public static bool IsWhitespace(string subject);
 public static bool IsWhitespace(this string subject);
 ```
@@ -64,6 +68,7 @@ Determines whether the given subject is `null` or `empty`.
 
 #### Interfaces
 ```csharp
+public bool IsNullOrEmpty(string subject);
 public static bool IsNullOrEmpty(string subject);
 public static bool IsNullOrEmpty(this string subject);
 ```
@@ -76,6 +81,7 @@ Determines whether the given subject is `null`, `empty`, or `whitespace`.
 
 #### Interfaces
 ```csharp
+public bool IsNullOrWhitespace(string subject);
 public static bool IsNullOrWhitespace(string subject);
 public static bool IsNullOrWhitespace(this string subject);
 ```
@@ -88,6 +94,7 @@ Determines whether the given subject has title casing.
 
 #### Interfaces
 ```csharp
+public bool IsTitlecase(string subject);
 public static bool IsTitlecase(string subject);
 public static bool IsTitlecase(this string subject);
 ```
@@ -100,6 +107,7 @@ Determines whether the given string features a capitalised first word.
 
 #### Interfaces
 ```csharp
+public bool IsCapitalised(string subject);
 public static bool IsCapitalised(string subject);
 public static bool IsCapitalised(this string subject);
 ```
@@ -112,6 +120,7 @@ Determines whether the given subject is formed of alpha-only characters.
 
 #### Interfaces
 ```csharp
+public bool IsAlpha(string subject);
 public static bool IsAlpha(string subject);
 public static bool IsAlpha(this string subject);
 ```
@@ -124,6 +133,7 @@ Determines whether the given subject is formed of numeric-only characters.
 
 #### Interfaces
 ```csharp
+public bool IsNumeric(string subject);
 public static bool IsNumeric(string subject);
 public static bool IsNumeric(this string subject);
 ```
@@ -136,6 +146,7 @@ Determines whether the given subject is formed of alphanumeric characters.
 
 #### Interfaces
 ```csharp
+public bool IsAlphaNumeric(string subject);
 public static bool IsAlphaNumeric(string subject);
 public static bool IsAlphaNumeric(this string subject);
 ```
@@ -149,6 +160,7 @@ Determines whether the given subject matches the given regex pattern.
 
 #### Interfaces
 ```csharp
+public bool Matches(string subject, string pattern);
 public static bool Matches(string subject, string pattern);
 public static bool Matches(this string subject, string pattern);
 ```
@@ -164,6 +176,7 @@ Retrieves the section of the string located between the given bookends.
 
 #### Interfaces
 ```csharp
+public string Between(string subject string left, string right);
 public static string Between(string subject string left, string right);
 public static string Between(this string subject string left, string right);
 ```
@@ -178,6 +191,7 @@ Explode the given string into a collection, delimited by the given separator(s).
 
 #### Interfaces
 ```csharp
+public ICollection<string> Explode(string subject, char[] separators);
 public static ICollection<string> Explode(string subject, char[] separators);
 public static ICollection<string> Explode(this string subject, char[] separators);
 ```
@@ -191,6 +205,7 @@ Implode the given collection of strings to a single string using the given separ
 
 #### Interfaces
 ```csharp
+public string Implode(char separator, ICollection<string> substrings);
 public static string Implode(char separator, ICollection<string> substrings);
 ```
 
@@ -202,6 +217,7 @@ Convert the given string to title case.
 
 #### Interfaces
 ```csharp
+public string Titlecase(string subject);
 public static string Titlecase(string subject);
 public static string Titlecase(this string subject);
 ```
@@ -213,6 +229,7 @@ Convert the given string to have one with a capitalised first word.
 
 #### Interfaces
 ```csharp
+public string Capitalise(string subject);
 public static string Capitalise(string subject);
 public static string Capitalise(this string subject);
 ```
