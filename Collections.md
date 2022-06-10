@@ -4,6 +4,8 @@
 * [GetByPropertyMax](#getbypropertymax)
 * [PartitionBy](#partitionby)
 
+---
+
 ### IsEmpty
 Determines whether the subject called upon is empty.
 
