@@ -1,7 +1,4 @@
 ## Index
-
----
-
 * [Deterministic Members](#deterministic-members)
     * [`IsNull(string subject)`](#isnull)
     * [`IsEmpty(string subject)`](#isempty)
@@ -21,6 +18,8 @@
     * [`Implode(char separator, ICollection<string> substrings)`](#implode)
     * [`Titlecase(string subject)`](#titlecase)
     * [`Capitalise(string subject)`](#capitalise)
+
+---
 
 # Deterministic Members
 ### IsNull
