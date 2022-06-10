@@ -1,4 +1,7 @@
 ## Index
+
+---
+
 * [Deterministic Members](#deterministic-members)
     * [`IsNull(string subject)`](#isnull)
     * [`IsEmpty(string subject)`](#isempty)
