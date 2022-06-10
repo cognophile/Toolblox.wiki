@@ -1,4 +1,3 @@
-## Strings
 ### Index
 * [Deterministic Members](#deterministic-members)
     * [`IsNull(string subject)`](#isnull)
