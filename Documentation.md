@@ -9,15 +9,25 @@ Access the suite of the functionality provided by the library via this class and
 The below members can be accessed statically via the `Toolblox` class, or upon an instance of said class. These encapsulate and provide the functionality of the library in a categorised manner. Documentation for their public members can be found in the right-hand sidebar.
 
 ##### Static
-
-##### Instance
 ```csharp
 public static StringBlock Strings;
 public static BooleanBlock Boolean;
 public static CollectionBlock Collections;
+public static DateBlock Dates;
+public static JsonBlock Json;
 public static NumberBlock Numbers;
 public static ObjectBlock Objects;
-public static JsonBlock Json;
+```
+
+##### Instance
+```csharp
+public StringBlock StringBlock;
+public BooleanBlock BooleanBlock;
+public CollectionBlock CollectionBlock;
+public DateBlock DateBlock;
+public JsonBlock JsonBlock;
+public NumberBlock NumberBlock;
+public ObjectBlock ObjectBlock;
 ```
 
 #### Interfaces
@@ -30,7 +40,7 @@ public static void DoSomething(string myString)
 {
     ...
     Toolblox blox = new();
-    bool result = blox.Strings.IsNull(myString);
+    bool result = blox.StringBlock.IsNull(myString);
     ...
 }
 ```
@@ -50,7 +60,7 @@ public static void DoSomething(string myString)
 
 ##### Extensions
 ```csharp
-using Cognophile.Toolblox.Extensions;
+using Cognophile.Toolblox.Blocks.Extensions.Strings;
 ...
 
 public static void DoSomething(string myString)
