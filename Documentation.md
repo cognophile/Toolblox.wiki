@@ -10,24 +10,24 @@ The below members can be accessed statically via the `Toolblox` class, or upon a
 
 ##### Static
 ```csharp
-public static StringBlock Strings;
-public static BooleanBlock Boolean;
-public static CollectionBlock Collections;
-public static DateBlock Dates;
-public static JsonBlock Json;
-public static NumberBlock Numbers;
-public static ObjectBlock Objects;
+public static StringBlock Strings { get; } = new();
+public static BooleanBlock Boolean { get; } = new();
+public static CollectionBlock Collections { get; } = new();
+public static DateBlock Dates { get; } = new();
+public static JsonBlock Json { get; } = new();
+public static NumberBlock Numbers { get; } = new();
+public static ObjectBlock Objects { get; } = new();
 ```
 
 ##### Instance
 ```csharp
-public StringBlock StringBlock;
-public BooleanBlock BooleanBlock;
-public CollectionBlock CollectionBlock;
-public DateBlock DateBlock;
-public JsonBlock JsonBlock;
-public NumberBlock NumberBlock;
-public ObjectBlock ObjectBlock;
+public StringBlock StringBlock { get; } = new();
+public BooleanBlock BooleanBlock { get; } = new();
+public CollectionBlock CollectionBlock { get; } = new();
+public DateBlock DateBlock { get; } = new();
+public JsonBlock JsonBlock { get; } = new();
+public NumberBlock NumberBlock { get; } = new();
+public ObjectBlock ObjectBlock { get; } = new();
 ```
 
 #### Interfaces
