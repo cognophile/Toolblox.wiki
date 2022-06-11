@@ -7,4 +7,4 @@
     * [Boolean](https://github.com/cognophile/Toolblox/wiki/Boolean)
     * [Dates](https://github.com/cognophile/Toolblox/wiki/Dates)
     * [JSON](https://github.com/cognophile/Toolblox/wiki/Json)
-    * OperationResult
+    * [OperationResult](https://github.com/cognophile/Toolblox/wiki/Operations)
