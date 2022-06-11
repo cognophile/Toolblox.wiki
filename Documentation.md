@@ -1,6 +1,6 @@
 This page details the interface and behavioural documentation for the Toolblox library. 
 
-The documentation is broken down into the various `blocks` which form the suite of behaviour. Within each page, each method will be described with its variant interfaces - instance, static, and extension. 
+The documentation is broken down into the various `Blocks` which form the suite of behaviour. Within each page, each method will be described with its variant interfaces - instance, static, and extension. 
 
 ### Toolblox
 Access the suite of the functionality provided by the library via this class and its members. Alternative access to a select functionality set is also available via the Extensions namespace of the library. 
