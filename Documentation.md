@@ -7,18 +7,17 @@ Access the suite of the functionality provided by the library via this class and
 
 #### Members
 The below members can be accessed statically via the `Toolblox` class, or upon an instance of said class. These encapsulate and provide the functionality of the library in a categorised manner. Documentation for their public members can be found in the right-hand sidebar.
- 
+
+##### Static
+
+##### Instance
 ```csharp
 public static StringBlock Strings;
-public static NumberBlock Numbers;
+public static BooleanBlock Boolean;
 public static CollectionBlock Collections;
+public static NumberBlock Numbers;
 public static ObjectBlock Objects;
-public static DateBlock Dates;
 public static JsonBlock Json;
-public static ValidationBlock Validation;
-public static MvcBlock Mvc;
-public static GuardBlock Guards;
-public static TestBlock Tests;
 ```
 
 #### Interfaces
