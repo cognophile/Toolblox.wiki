@@ -5,6 +5,9 @@ The documentation is broken down into the various `Blocks` which form the suite 
 ### Toolblox
 Access the suite of the functionality provided by the library via this class and its members. Alternative access to a select functionality set is also available via the Extensions namespace of the library. 
 
+#### Implements
+* `IToolblox` : Provides contractual assurance of instance properties on the implementor. 
+
 #### Members
 The below members can be accessed statically via the `Toolblox` class, or upon an instance of said class. These encapsulate and provide the functionality of the library in a categorised manner. Documentation for their public members can be found in the right-hand sidebar.
 
