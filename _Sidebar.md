@@ -1,7 +1,7 @@
 * [Home](https://github.com/cognophile/Toolblox/wiki/Home)
 * [Documentation](https://github.com/cognophile/Toolblox/wiki/Documentation)
     * [Strings](https://github.com/cognophile/Toolblox/wiki/Strings)
-    * Numbers
+    * [Numbers](https://github.com/cognophile/Toolblox/wiki/Numbers)
     * [Collections](https://github.com/cognophile/Toolblox/wiki/Collections)
     * [Objects](https://github.com/cognophile/Toolblox/wiki/Objects)
     * [Boolean](https://github.com/cognophile/Toolblox/wiki/Boolean)
