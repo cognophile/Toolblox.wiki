@@ -1,5 +1,5 @@
 * [Home](https://github.com/cognophile/Toolblox/wiki/Home)
-* [Documentation](https://github.com/cognophile/Toolblox/wiki/Documentation)
+* [Getting started](https://github.com/cognophile/Toolblox/wiki/Getting-started)
     * [Strings](https://github.com/cognophile/Toolblox/wiki/Strings)
     * [Numbers](https://github.com/cognophile/Toolblox/wiki/Numbers)
     * [Collections](https://github.com/cognophile/Toolblox/wiki/Collections)
